@@ -915,11 +915,6 @@ trMA.LaudsGlory.melody = miscellanea_en_UK_ware.misc.Idiomelon
 trMA.LaudsGlory.incipit = "…"
 trMA.LaudsGlory.text = //me.m02.d17_en_UK_ware.meMA.LaudsGlory.text "Thou art a gift of holiness, O Theodore, in thy wisdom bringing to the world the riches of the divine life. Christ has glorified thy memory; and rejoicing in thy feast with one accord, we faithful praise thy labours and thy sufferings."
 
-trMA.LaudsTheotokion.mode = miscellanea_en_UK_ware.misc.Mode6
-trMA.LaudsTheotokion.melody = //he.o_en_UK_ware.heOT.TheotokeSyEi.name
-trMA.LaudsTheotokion.incipit = "…"
-trMA.LaudsTheotokion.text = //he.o_en_UK_ware.heOT.TheotokeSyEiAthloforou.text
-
 trMA.Aposticha1.mode = miscellanea_en_UK_ware.misc.Mode3
 trMA.Aposticha1.melody = miscellanea_en_UK_ware.misc.Idiomelon
 trMA.Aposticha1.incipit = "…"

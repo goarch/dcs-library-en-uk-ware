@@ -813,11 +813,6 @@ trMA.LaudsGlory.melody = miscellanea_en_UK_ware.misc.Idiomelon
 trMA.LaudsGlory.incipit = "Holy Fathers, the fame of…"
 trMA.LaudsGlory.text = "Holy Fathers, the fame of your virtuous actions has gone out over all the earth, and in heaven ye have received the reward of your labours. Ye have destroyed the host of demons and now ye dwell with the ranks of the angels, whose lives ye strove to emulate without reproach. Since ye have boldness before the Lord, pray for us, that peace may be granted to our souls."
 
-trMA.LaudsTheotokion.mode = miscellanea_en_UK_ware.misc.Mode6
-trMA.LaudsTheotokion.melody = //he.o_en_UK_ware.heOT.TheotokeSyEi.name
-trMA.LaudsTheotokion.incipit = "…"
-trMA.LaudsTheotokion.text = //he.o_en_UK_ware.heOT.TheotokeSyEiOsion.text
-
 trLI.MM.CommunionHymn.text = properties_en_UK_ware.media.key
 
 trLI.Megalynarion.text = ""
