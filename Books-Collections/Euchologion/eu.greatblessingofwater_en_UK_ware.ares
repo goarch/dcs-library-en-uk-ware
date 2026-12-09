@@ -102,9 +102,9 @@ euGW.R12.text = ""
 
 euGW.R13.text = ""
 
-euGW.Troparion6.mode = me.m01.d12_en_UK_ware.meVE.AposGlory.mode
-euGW.Troparion6.incipit = me.m01.d12_en_UK_ware.meVE.AposGlory.incipit
-euGW.Troparion6.text = me.m01.d12_en_UK_ware.meVE.AposGlory.text
+//euGW.Troparion6.mode = me.m01.d12_en_UK_ware.meVE.AposGlory.mode
+//euGW.Troparion6.incipit = me.m01.d12_en_UK_ware.meVE.AposGlory.incipit
+//euGW.Troparion6.text = me.m01.d12_en_UK_ware.meVE.AposGlory.text
 
 euGW.R14.text = ""
 
