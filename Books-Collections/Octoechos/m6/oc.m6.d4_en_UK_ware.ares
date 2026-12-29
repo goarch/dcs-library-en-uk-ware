@@ -1,6 +1,6 @@
 A_Resource_Whose_Name = oc.m6.d4_en_UK_ware
 
-ocMA.AposTheotokion.mode = miscellanea_en_UK_ware.misc.Mode6
+ocMA.AposTheotokion.mode = he.a.m6_en_UK_ware.heAU.TriimerosAnestis.mode
 ocMA.AposTheotokion.greekmelody = he.a.m6_en_UK_ware.heAU.TriimerosAnestis.greekname
 ocMA.AposTheotokion.melody = he.a.m6_en_UK_ware.heAU.TriimerosAnestis.name
 ocMA.AposTheotokion.incipit = "When the all-pure Virgin saw…"
